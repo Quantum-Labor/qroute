@@ -46,6 +46,10 @@ dev = [
     "ruff>=0.7",
     "mypy>=1.13",
     "pre-commit>=4.0",
+    # Required by the HF Space app (space/app.py), which tests/test_space_app.py
+    # imports. Not runtime deps of the qroute package itself.
+    "gradio>=5.0",
+    "matplotlib>=3.8",
 ]
 
 [project.urls]
@@ -84,6 +88,7 @@ testpaths = ["tests"]
 addopts = "-ra --strict-markers"
 markers = [
     "slow: tests that train a router to convergence (seconds or more)",
+    "unit: fast unit tests (includes the HF Space app smoke tests)",
 ]
 
 [tool.coverage.run]

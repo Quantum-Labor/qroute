@@ -1,0 +1,6 @@
+# The Space serves precomputed toy-MoE results and renders matplotlib charts.
+# It does no live training/inference, so torch / pennylane / qroute are NOT in
+# the image -- keeping it tiny.
+gradio>=5.0
+matplotlib>=3.8
+numpy<2.1

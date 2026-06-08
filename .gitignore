@@ -72,3 +72,4 @@ Thumbs.db
 scripts/*
 !scripts/run_benchmarks.py
 !scripts/train_toy.py
+!scripts/precompute_space.py
