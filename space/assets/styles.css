@@ -29,8 +29,8 @@ footer { display: none !important; }
   margin-bottom: 8px;
 }
 .qr-hero-inner { display: flex; align-items: center; gap: 28px; padding: 30px 34px; flex-wrap: wrap; }
-.qr-hero-art { flex: 1 1 540px; min-width: 320px; }
-.qr-hero-art img { width: 100%; height: auto; display: block; border-radius: 12px; }
+.qr-hero-art { flex: 1 1 540px; min-width: 0; }
+.qr-hero-art svg, .qr-hero-art img { width: 100%; height: auto; display: block; border-radius: 12px; }
 .qr-hero-copy { flex: 1 1 320px; min-width: 280px; }
 .qr-title {
   font-family: "Inter", system-ui, sans-serif; font-weight: 800; font-size: 44px;
